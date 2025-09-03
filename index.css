@@ -1,0 +1,14 @@
+body {
+    color:#35171a;
+    background-color: #d6c2c5;
+    font-family: 'chewy', cursive;
+    
+}
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    list-style-type: none;
+    align-items: center;
+    padding: 15px;
+}
